@@ -1,12 +1,14 @@
 # DyeingTime AI 短剧工厂
 
+[English](README.en.md) | 简体中文
+
 <p align="center">
   <img src="./docs/img/logo.png" alt="DyeingTime Logo" width="160" />
 </p>
 
 <p align="center">
   <a href="./LICENSE">
-    <img src="https://img.shields.io/badge/License-Proprietary-red.svg" alt="License: Proprietary" />
+    <img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg" alt="License: Apache 2.0" />
   </a>
   <a href="https://img.shields.io/badge/%E5%89%8D%E7%AB%AF-React%20%2B%20Vite-61DAFB">
     <img src="https://img.shields.io/badge/%E5%89%8D%E7%AB%AF-React%20%2B%20Vite-61DAFB" alt="Frontend" />
@@ -378,12 +380,13 @@ dyeingtime/
 
 ---
 
-## 📄 版权与许可
+## 📄 License
 
-本项目为**闭源专有软件**，著作权归 **Timeregainedme** 所有，保留所有权利。
+Copyright © 2026 Timeregainedme
 
-未经著作权人事先书面许可，不得复制、修改、分发、再发布、公开传播、转授权或商用。
-完整条款见 [LICENSE](./LICENSE)。
+This project is licensed under the Apache License, Version 2.0. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the [LICENSE](./LICENSE) file for the specific language governing permissions and limitations under the License.
 
 > 第三方依赖（FastAPI、React、Ant Design 等）仍遵循各自的许可协议。
 
